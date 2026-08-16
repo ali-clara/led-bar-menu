@@ -55,3 +55,22 @@ Gandalf:
       amount: 1/2
       units: oz
   notes: ''
+Frodo:
+  collection: Lord of the Rings
+  ingredients:
+    Brandy:
+      amount: 3/4
+      units: Oz
+    Sloe Gin:
+      amount: 3/4
+      units: Oz
+    Creme de Cacao:
+      amount: 1/4
+      units: Oz
+    Lemon:
+      amount: ''
+      units: Squeeze
+    Orange Bitters:
+      amount: ''
+      units: Splash
+  notes: ''

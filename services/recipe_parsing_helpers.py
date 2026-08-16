@@ -581,7 +581,7 @@ class Menu:
         tags_dict_copy = copy.copy(used_tags)
         for key in tags_dict_copy:
             if used_tags[key]["ingredients"] is None:
-                logger.info(f"Empty tag: {key.split('"')[0]}")
+                logger.info(f"Empty tag: {key}")
                 # Remove it as a key
                 self.unstocked_tags.append(key)
                 used_tags.pop(key)
