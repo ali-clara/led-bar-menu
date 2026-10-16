@@ -1,8 +1,10 @@
 import yaml
 
+config_path = "..config/"
+
 overstock = []
 
-with open("ingredients.csv", 'r') as file:
+with open(config_path+"ingredients.csv", 'r') as file:
     for i in file.read().split("\n"):
         if ',' not in i:
             continue
@@ -11,7 +13,7 @@ with open("ingredients.csv", 'r') as file:
 existing_clearance = []
 contents = {}
 
-with open("tags_meta.yml") as stream:
+with open(config_path + "tags_meta.yml") as stream:
     contents = yaml.safe_load(stream)
 
 contents['Clearance']['ingredients'] += overstock
