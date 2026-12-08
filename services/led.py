@@ -143,16 +143,19 @@ class LED:
 # -------------------- COLORS -------------------- #
 
     def load_colors(self):
-        self.rainbow_dict = {"yellow": (255, 237, 0),
-                            "red": (228, 3, 3),
-                            "orange": (255, 69, 0),
-                            "green": (0, 255, 10),
-                            "blue": (0, 77, 255),
-                            "violet": (117, 7, 135),
+
+        # these MUST be named a color that HTML recognizes or they won't
+        # show up on the website. Hence lightSkyBlue and gold
+        self.rainbow_dict = {"gold": (255, 237, 0), # yellow
+                            "firebrick": (228, 3, 3), # red
+                            "darkorange": (255, 69, 0),
+                            "forestgreen": (0, 255, 10),
+                            "royalblue": (0, 77, 255),
+                            "darkviolet": (117, 7, 135),
                             "white": (255, 255, 255),
-                            "pink": (255, 105, 180),
-                            "light blue": (0, 191, 255),
-                            "brown": (139, 69, 19),
+                            "hotpink": (255, 105, 180),
+                            "lightskyblue": (0, 191, 255), # light blue
+                            "saddlebrown": (139, 69, 19), # brown
                             }
         
         self.unused_colors = list(self.rainbow_dict.values())
@@ -187,6 +190,11 @@ class LED:
         
         return color
 
+    def get_color_name_from_rgb(self, rgb:tuple):
+        names = list(self.rainbow_dict.keys())
+        colors = list(self.rainbow_dict.values())
+        index = colors.index(rgb)
+        return names[index]
 
 
 # -------------------- LIGHTS -------------------- #
@@ -200,12 +208,17 @@ class LED:
         # """
         print(group_list)
 
+        used_colors = []
+
         for spirit_list in group_list:
             color = self.get_rainbow_color()
+            used_colors.append(self.get_color_name_from_rgb(color))
             print(color)
             for spirit in spirit_list:
                 print(spirit)
                 self.illuminate_spirit(spirit, color, flash, verbose)
+
+        return used_colors
 
     
     def illuminate_spirit(self, spirit_input, color=None, flash=False, verbose=True):
@@ -431,9 +444,12 @@ if __name__ == "__main__":
     myled = LED(myMenu)
     # print(myled.non_cabinet_locations)
     
-    print(myled.spirit_color_dict)
+    # print(myled.spirit_color_dict)
 
-    print(myled.get_color_by_spirit("galliano"))
+    # print(myled.get_color_by_spirit("galliano"))
+
+    # should be orange
+    print(myled.get_color_name_from_rgb((255, 69, 0)))
 
 
     # myled.illuminate_location("L2", verbose=True, flash=True)
