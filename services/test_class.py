@@ -245,7 +245,8 @@ class TestView(FlaskView):
                 #     self.lit_up_ingredients.add(alias)
                 lit_up_ingredients.append(aliases)
 
-        self.lights.illuminate_spirits_by_group(lit_up_ingredients, flash=False)
+        colors = self.lights.illuminate_spirits_by_group(lit_up_ingredients, flash=False)
+        print(colors)
 
         # Part 2 - the website. For each ingredient
         rendered_ingredients = []
@@ -260,7 +261,7 @@ class TestView(FlaskView):
         notes = self.main_menu.menu_dict[arg]["notes"]
         
         # Then render the html page
-        return render_template('recipe.html', header=recipe.format_as_recipe(arg), cocktail=arg, ingredients=rendered_ingredients, units=units, amounts=amounts, notes=notes)
+        return render_template('recipe.html', header=recipe.format_as_recipe(arg), cocktail=arg, ingredients=rendered_ingredients, units=units, amounts=amounts, notes=notes, colors=colors)
 
     @method("POST")
     @method("GET")
