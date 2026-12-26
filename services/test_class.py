@@ -531,7 +531,7 @@ class TestView(FlaskView):
             params.add_or_update_param("flashing", True)
             t = threading.Thread(target=self.lights.illuminate_location, args=(coordinate, True, False))
             t.start()
-            self.threads.append(t)
+            # self.threads.append(t)
             # self.lights.illuminate_location(self.input_coord, flash=True)
             # result = f'Lighting up coordinate {coordinate}'
             if coordinate in self.main_menu.unused_locations or coordinate in self.main_menu.non_cabinet_locations:
@@ -711,7 +711,7 @@ class TestView(FlaskView):
         t = threading.Thread(target=self.lights.animate_generalized, args=(self.lights.screensaver, 5),
                              kwargs={"cx": 10, "cy": 10, "rball": 4})
         t.start()
-        self.threads.append(t)
+        # self.threads.append(t)
 
         return render_template("empty_template.html")
 
