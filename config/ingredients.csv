@@ -23,14 +23,14 @@ cuervo_gold,H3
 largo_bay_151, C4
 yuzu_curacao, B17
 boulard_calvados,out
-dryfly_gin,fridge
+dryfly_gin,none
 christian_brothers_vsop,overflow
 christian_brothers_vs,overflow
 tj_mezcal,none
 genepy, A2
 yellow_chartreuse, B2
 green_chartreuse, B4
-1800_tequila,E10
+1800_tequila,overflow
 lofi_gentian, J4
 amaro_04, L3
 zirbenz, L5
@@ -99,7 +99,6 @@ st_germain, none
 islay_scotch,C8
 champagne,fridge
 black_velvet, none
-amaro_nonino,none
 de_kuyper_creme_de_menthe, none
 
 red_blend_portugal,overflow
@@ -306,4 +305,8 @@ pages_creme_de_violette,A20
 drillaud_blackberry,L1
 
 berneroy_calvados_,D8
+
+citadellr_gin,F5
+
+empress_gin,E11
 
