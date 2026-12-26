@@ -8,8 +8,9 @@
 
 <body>
   <div class="grid-container">
-      <div class="header">
+      <div class="header"> 
           <h2>{{header}}</h2>
+          <!-- <span style="background-color: darkorange;">test color</span> -->
       </div>
   
       <div class="left">
@@ -27,7 +28,8 @@
       <div class="middle">
         <h4>Ingredients</h4>
             {% for i in range(ingredients|length) %}
-            &emsp;{{ingredients[i]}}<br>
+            <!-- &emsp;<span style="background: {{ colors[i] }};">{{ingredients[i]}}</span><br> -->
+            &emsp;<span style="text-decoration: underline; text-decoration-thickness: 5px; text-decoration-color: {{ colors[i] }};">{{ingredients[i]}}  </span><br>
             &emsp;&emsp;{{amounts[i]}} {{units[i]}}<br>
             {% endfor %}
         <h4>Bartenders Notes</h4>
