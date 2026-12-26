@@ -5,7 +5,7 @@ knappogue_12_year, C22
 pitu_cachaca,overflow
 high_west_bourye,overflow
 aultmore_12_year, C19
-the_deacon, E23
+the_deacon,false
 azunia_reposado,E16
 tanqueray_sevilla, E5
 sonoma_cherrywood_rye, E19
@@ -26,7 +26,7 @@ boulard_calvados,out
 dryfly_gin,fridge
 christian_brothers_vsop,overflow
 christian_brothers_vs,overflow
-tj_mezcal, E15
+tj_mezcal,none
 genepy, A2
 yellow_chartreuse, B2
 green_chartreuse, B4
@@ -99,7 +99,7 @@ st_germain, none
 islay_scotch,C8
 champagne,fridge
 black_velvet, none
-amaro_nonino, none
+amaro_nonino,none
 de_kuyper_creme_de_menthe, none
 
 red_blend_portugal,overflow
@@ -250,11 +250,11 @@ port,fridge
 ruby_porto,fridge
 
 blanc_vermouth,fridge
-bainbridge_doug_fir_gin,F5
+bainbridge_doug_fir_gin,B17
 
 chateaux_blue_curacao,J6
 
-mesquite_smoked_whiskey,D21
+mesquite_smoked_whiskey,G6
 
 saint_george_single_malt,C17
 

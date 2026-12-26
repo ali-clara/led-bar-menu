@@ -549,3 +549,28 @@ White Rose:
       amount: '0.5'
       units: oz
   notes: ''
+Harvest Moon:
+  collection: '2201'
+  ingredients:
+    Rye:
+      amount: 1/2
+      units: oz
+    Cognac:
+      amount: 1/2
+      units: oz
+    Amaro 14:
+      amount: 3/4
+      units: oz
+    Lemon:
+      amount: 1/2
+      units: ''
+    Nixta:
+      amount: 1/2
+      units: oz
+    Cinnamon Infused Whiskey:
+      amount: ''
+      units: Splash
+    Egg White:
+      amount: '1'
+      units: Frothed
+  notes: Inspired by that pumpkin seed orgeat from the bar in Durham
