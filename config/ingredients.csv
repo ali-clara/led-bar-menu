@@ -13,7 +13,7 @@ roku, E2
 sipsmith_sloe_gin, D2
 fidelitas_kirsch, F8
 pear_williams, F10
-tanqueray_london_dry, F2
+tanqueray_london_dry,F2
 zignum_reposado,overflow
 famous_grouse,F18
 famous_grouse_smoky_black,E18
@@ -25,7 +25,7 @@ yuzu_curacao, B17
 boulard_calvados,out
 dryfly_gin,none
 christian_brothers_vsop,overflow
-christian_brothers_vs,overflow
+christian_brothers_vs,F15
 tj_mezcal,none
 genepy, A2
 yellow_chartreuse, B2
@@ -56,7 +56,7 @@ meletti, B10
 mr_stacks_creme_de_cacao, C13
 cristiani_amaretto, G12
 galliano,B20
-bulleit_95_rye, F22
+bulleit_95_rye,none
 four_roses_bourbon, G2
 amaro_14, J3
 bols_triple_sec,overflow
@@ -309,4 +309,14 @@ berneroy_calvados_,D8
 citadellr_gin,F5
 
 empress_gin,E11
+
+centenario_reposado,E15
+
+planteray_coconut,E22
+
+planteray_peru,B9
+
+daristi_xtabentun,D22
+
+hpnotiq,F19
 

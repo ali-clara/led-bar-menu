@@ -55,15 +55,17 @@ Fruit Liqueur:
 Sweet Liqueur:
   collection: Tags
   ingredients:
+  - Anisette
   - pimms
-  - midori
-  - Coffee Liqueur
-  - Fruit Liqueur
-  - Creme de Violette
-  - drillaud_blackberry
-  - Falernum
-  - Elderflower Liqueur
   - Creme de Cassis
+  - drillaud_blackberry
+  - Creme de Violette
+  - midori
+  - Elderflower Liqueur
+  - hpnotiq
+  - Falernum
+  - Fruit Liqueur
+  - Coffee Liqueur
 Green Chartreuse (Flammable):
   collection: Tags
   ingredients:
@@ -196,3 +198,7 @@ Creme de Violette:
   collection: Tags
   ingredients:
   - pages_creme_de_violette
+Anisette:
+  collection: Tags
+  ingredients:
+  - null

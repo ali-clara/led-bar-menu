@@ -5,19 +5,22 @@ Cachaca:
   notes: Contains all Cachaca
 Coconut Rum:
   collection: Tags
-  ingredients: null
+  ingredients:
+  - planteray_coconut
   notes: Should include all coconut rum
 Dark Rum:
   collection: Tags
   ingredients:
-  - rhum_barbancourt
   - plantation_dark
+  - rhum_barbancourt
+  - planteray_peru
   notes: Should include all dark rums, not light or golden
 Flavored Rum:
   collection: Tags
   ingredients:
-  - Coconut Rum
+  - planteray_coconut
   - plantation_pineapple
+  - Coconut Rum
   notes: Should include all rum with atypical flavor
 Gold Rum:
   collection: Tags

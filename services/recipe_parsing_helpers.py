@@ -1022,11 +1022,11 @@ class Menu:
                 except Exception as e:
                     logger.error(e)
 
-        # self.update()
-        if spirit in self.get_out_of_stock():
-            return True
-        else:
+        self.update()
+        if self.is_in_stock(spirit):
             return False
+        else:
+            return True
 
     def add_spirit_to_tag(self, spirit:str, tag:str):
         parent = self.find_tag_parent(tag)

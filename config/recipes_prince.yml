@@ -17,3 +17,48 @@ Take Me With You:
       amount: '1'
       units: dash
   notes: Pour over a flaming lime peel
+Let's Go Crazy:
+  collection: Prince
+  ingredients:
+    Gin:
+      amount: '1'
+      units: oz
+    Blanc Vermouth:
+      amount: '1'
+      units: oz
+    Campari:
+      amount: '0.5'
+      units: oz
+    Planteray Coconut:
+      amount: '0.5'
+      units: oz
+  notes: ''
+Purple Rain:
+  collection: Prince
+  ingredients:
+    Empress Gin:
+      amount: '1.5'
+      units: oz
+    Creme de Violette:
+      amount: '0.5'
+      units: oz
+    Yellow Chartreuse:
+      amount: '0.75'
+      units: oz
+    Lemon:
+      amount: '0.125'
+      units: oz
+  notes: ''
+Darling Nikki:
+  collection: Prince
+  ingredients:
+    Rhum Barbancourt:
+      amount: '1'
+      units: oz
+    Amaro 14:
+      amount: '0.5'
+      units: oz
+    Cointreau Noir:
+      amount: '0.25'
+      units: oz
+  notes: ''

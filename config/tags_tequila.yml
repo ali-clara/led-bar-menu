@@ -31,9 +31,10 @@ Tequila Blanco:
 Tequila Reposado:
   collection: Tags
   ingredients:
-  - azunia_reposado
+  - centenario_reposado
   - cuervo_gold
   - zignum_reposado
+  - azunia_reposado
   notes: Can include reposado mezcals
 Del Maguey Vida:
   collection: Tags

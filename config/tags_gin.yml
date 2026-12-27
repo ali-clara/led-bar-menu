@@ -1,12 +1,12 @@
 Gin:
   collection: Tags
   ingredients:
-  - tanqueray_london_dry
-  - roku
-  - bainbridge_doug_fir_gin
-  - dryfly_gin
-  - citadellr_gin
   - empress_gin
+  - bainbridge_doug_fir_gin
+  - tanqueray_london_dry
+  - citadellr_gin
+  - roku
+  - dryfly_gin
   notes: Plain gins. For all gins, see Gin (Inclusive)
 Gin (Inclusive):
   collection: Tags

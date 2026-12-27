@@ -45,8 +45,9 @@ Liqueurs:
   collection: Tags
   ingredients:
   - brovo_ginger_liqueur
-  - midori
-  - Herbal Liqueur
   - Fruit Liqueur
+  - daristi_xtabentun
+  - Herbal Liqueur
   - Misc Liqueur
+  - midori
   notes: Include only high-level tags here
