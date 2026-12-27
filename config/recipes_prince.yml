@@ -62,3 +62,92 @@ Darling Nikki:
       amount: '0.25'
       units: oz
   notes: ''
+Computer Blue:
+  collection: Prince
+  ingredients:
+    Hpnotiq:
+      amount: '1'
+      units: oz
+    Tanqueray Rangpur Lime:
+      amount: '1'
+      units: oz
+    Douglas Fir:
+      amount: '.5'
+      units: oz
+    Lemon:
+      amount: '1'
+      units: Squeeze
+    Empress Gin:
+      amount: '1'
+      units: Splash
+  notes: ''
+Baby I'm a Star:
+  collection: Prince
+  ingredients:
+    Prosecco:
+      amount: '2'
+      units: oz
+    Brovo Ginger Liqueur:
+      amount: '0.5'
+      units: oz
+    Yellow Chartreuse (Inclusive):
+      amount: '0.5'
+      units: oz
+    Nonino:
+      amount: '0.25'
+      units: oz
+  notes: ''
+I Would Die 4 U:
+  collection: Prince
+  ingredients:
+    Centenario Reposado:
+      amount: '1'
+      units: oz
+    Lemon:
+      amount: '0.5'
+      units: oz
+    Nonino:
+      amount: '0.5'
+      units: oz
+    Cinnamon Infused Whiskey:
+      amount: '0.5'
+      units: tsp
+    Cardamom Tincture:
+      amount: '3'
+      units: drops
+  notes: ''
+The Beautiful Ones:
+  collection: Prince
+  ingredients:
+    Plantation Dark:
+      amount: '1.5'
+      units: oz
+    Red Wine:
+      amount: '0.5'
+      units: oz
+    Lemon:
+      amount: '.5'
+      units: oz
+    Simple Syrup:
+      amount: '.25'
+      units: oz
+  notes: ''
+When Doves Cry:
+  collection: Prince
+  ingredients:
+    Tequila Blanco:
+      amount: '1.5'
+      units: oz
+    Creme de Violette:
+      amount: '0.75'
+      units: oz
+    Cointreau:
+      amount: '0.5'
+      units: oz
+    Lime:
+      amount: '0.5'
+      units: oz
+    Salt and Glitter:
+      amount: '1'
+      units: Rim
+  notes: ''
