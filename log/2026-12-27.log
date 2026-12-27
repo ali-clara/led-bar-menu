@@ -4622,3 +4622,281 @@ Ingredients: ['Hpnotiq', 'Tanqueray Rangpur Lime', 'Douglas Fir', 'Lemon', 'Empr
 DEBUG: 01:59:53 - services.recipe_parsing_helpers:  Sorted recipe: [('1', 'oz', 'Hpnotiq'), ('1', 'oz', 'Tanqueray Rangpur Lime'), ('.5', 'oz', 'Douglas Fir'), ('1', 'Squeeze', 'Lemon'), ('1', 'Splash', 'Empress Gin')]
 INFO: 01:59:53 - services.test_class:  Recipe: Computer Blue 
 Ingredients: ['Hpnotiq', 'Tanqueray Rangpur Lime', 'Douglas Fir', 'Lemon', 'Empress Gin']
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Gin. 
+ Children: {'bainbridge_doug_fir_gin', 'tanqueray_london_dry', 'empress_gin', 'citadellr_gin', 'dryfly_gin', 'roku'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Creme de Violette. 
+ Children: {'pages_creme_de_violette'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Yellow Chartreuse (Inclusive). 
+ Children: {'gen-p', 'yellow_chartreuse'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Red Wine. 
+ Children: {'port', 'red_blend_portugal'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Chartreuse. 
+ Children: {'brucato_chaparral', 'genepy', 'gen-p', 'uncharted_rhapsody', 'green_chartreuse', 'yellow_chartreuse'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Elderflower Liqueur. 
+ Children: {'drillaud_elderflower', 'st_germain', 'craft_cordials_elderflower'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Tequila. 
+ Children: {'centenario_reposado', 'azunia_reposado', '1800_tequila', 'zignum_reposado', 'cuervo_gold'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Orange Bitters. 
+ Children: {'angostura_orange_bitters', 'hella_orange_bitters'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Mezcal. 
+ Children: {'del_maguey_classico', 'del_maguey_chichicapa', 'tj_mezcal', 'del_maguey_puebla'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Falernum. 
+ Children: {'velvet_falernum', 'brovo_lucky_falernum'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Brandy. 
+ Children: {'christian_brothers_vsop', 'christian_brothers_vs'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Sloe Gin. 
+ Children: {'sipsmith_sloe_gin'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Creme de Cacao. 
+ Children: {'mr_stacks_creme_de_cacao', 'giffard_cacao'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Orange Liqueur. 
+ Children: {'blue_curacao_jar', 'arancino_cinque_terra', 'dry_curacao', 'tacoma_punk', 'cointreau', 'cointreau_noir', 'mandarinetto', 'chateaux_blue_curacao', 'bols_triple_sec'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Maraschino. 
+ Children: {'luxardo_maraschino', 'cristiani_maraschino'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Whiskey. 
+ Children: {'509_canadian_whisky', 'sandstone_white_whiskey', 'sonoma_cherrywood_rye', 'four_roses_bourbon', 'famous_grouse', 'mesquite_smoked_whiskey', 'the_deacon', 'black_velvet', 'high_west_bourye', 'yellowstone_bourbon', 'famous_grouse_smoky_black', 'mellow_corn_whiskey_', 'bulleit_95_rye', 'knappogue_12_year', 'kilbrin_irish', 'saint_george_single_malt', 'aultmore_12_year'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Rum. 
+ Children: {'rhum_barbancourt', 'wray_and_nephew_overproof', 'plantation_light', 'plantation_dark', 'bacardi_gold', 'planteray_peru', 'largo_bay_151'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Calvados. 
+ Children: {'berneroy_calvados_', 'boulard_calvados'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Cognac. 
+ Children: {'cognac_comandon', 'christian_brothers_vsop', 'christian_brothers_vs'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Absinthe. 
+ Children: {'absente', 'marilyn_mansinthe'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Vodka (Inclusive). 
+ Children: {'red_huck_jar'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Light Rum. 
+ Children: {'plantation_light'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Dark Rum. 
+ Children: {'plantation_dark', 'rhum_barbancourt', 'planteray_peru'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Rye Whiskey. 
+ Children: {'sonoma_cherrywood_rye', 'bulleit_95_rye', 'high_west_bourye'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Tequila Blanco. 
+ Children: {'1800_tequila'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Bourbon. 
+ Children: {'yellowstone_bourbon', 'four_roses_bourbon', 'high_west_bourye'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: White Rum. 
+ Children: {'plantation_light'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Whisky. 
+ Children: {'509_canadian_whisky', 'sandstone_white_whiskey', 'sonoma_cherrywood_rye', 'four_roses_bourbon', 'famous_grouse', 'mesquite_smoked_whiskey', 'the_deacon', 'black_velvet', 'high_west_bourye', 'yellowstone_bourbon', 'famous_grouse_smoky_black', 'mellow_corn_whiskey_', 'bulleit_95_rye', 'knappogue_12_year', 'kilbrin_irish', 'saint_george_single_malt', 'aultmore_12_year'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Scotch. 
+ Children: {'famous_grouse_smoky_black', 'the_deacon', 'famous_grouse', 'aultmore_12_year'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Yuzu Gin. 
+ Children: {'yu_gin'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Black Lemon Bitters. 
+ Children: {'scrappy_black_lemon_bitters'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Kirschwasser. 
+ Children: {'fidelitas_kirsch'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Smoky Scotch Whisky. 
+ Children: {'famous_grouse_smoky_black', 'islay_scotch'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Aztec Chocolate Bitters. 
+ Children: {'hella_aztec_chocolate_bitters', 'fee_bros_aztec_chocolate_bitters'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Triple Sec. 
+ Children: {'blue_curacao_jar', 'arancino_cinque_terra', 'dry_curacao', 'tacoma_punk', 'cointreau', 'cointreau_noir', 'mandarinetto', 'chateaux_blue_curacao', 'bols_triple_sec'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Scotch Whisky. 
+ Children: {'famous_grouse_smoky_black', 'the_deacon', 'famous_grouse', 'aultmore_12_year'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Grapefruit Bitters. 
+ Children: {'scrappy_grapefruit_bitters'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Pear Brandy. 
+ Children: {'pear_williams'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Amaretto. 
+ Children: {'cristiani_amaretto', 'creme_de_noyaux'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Coffee Liqueur. 
+ Children: {'kahlua', 'drip_coffee_liqueur'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Overproof Rum. 
+ Children: {'largo_bay_151', 'wray_and_nephew_overproof'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Black Walnut Bitters. 
+ Children: {'fee_bros_black_walnut'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Dark Creme de Cacao. 
+ Children: {'giffard_cacao'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Planteray Dark Rum. 
+ Children: {'plantation_dark'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Smoky Scotch. 
+ Children: {'famous_grouse_smoky_black', 'islay_scotch', 'mesquite_smoked_whiskey'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: White Creme de Cacao. 
+ Children: {'mr_stacks_creme_de_cacao'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Macadamia Liqueur. 
+ Children: {'kahana_mac_nut'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Creme de Cassis. 
+ Children: {'creme_de_cassie_de_dijon'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Canadian Whisky. 
+ Children: {'509_canadian_whisky', 'black_velvet'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Del Maguey Vida. 
+ Children: {'del_maguey_classico', 'del_maguey_chichicapa', 'del_maguey_puebla'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Gentian Amaro. 
+ Children: {'lofi_gentian'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  Tag identified: Chocolate Bitters. 
+ Children: {'hella_aztec_chocolate_bitters', 'fee_bros_aztec_chocolate_bitters', 'angostura_cacao_bitters'}
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  All ingredients identified:
+DEBUG: 02:05:33 - services.recipe_parsing_helpers:  {'pages_creme_de_violette', 'Maple Syrup', 'sonoma_cherrywood_rye', 'Chocolate Bitters', 'Whiskey', 'Orange Flower Water', 'planteray_peru', 'Peachtree', 'Prickly Pear Syrup', 'knappogue_12_year', 'Szechuan bitters', 'Hpnotiq', 'Brucato Chaparral', 'BroVo Amaro #4', 'Rum', 'Cookie Monster Bitters', 'velvet_falernum', 'Amaro 14', 'Simple Syrup', 'Maraschino', 'Club Soda', 'the_deacon', 'Grapefruit Bitters', 'Seltzer', 'christian_brothers_vs', 'Lillet Blanc', 'mandarinetto', 'Lime Juice', 'Whisky', 'Overproof Rum', 'marilyn_mansinthe', 'Aztec Chocolate Bitters', 'Aperol', 'Grapefruit Sparkling Water', 'Douglas Fir', 'aultmore_12_year', 'Pear Brandy', 'Yellow Chartreuse (Inclusive)', 'Elderflower Liqueur', 'Hella Orange Bitters', 'plantation_dark', 'Cinnamon', 'White Sugar', 'Lemon', 'hella_orange_bitters', 'absente', 'Black Lemon Bitters', 'Szechuan Tincture', 'famous_grouse_smoky_black', 'Four Roses Bourbon', 'cristiani_maraschino', 'yellow_chartreuse', 'Vodka (Inclusive)', 'Light Rum', 'Dry Vermouth', 'red_huck_jar', 'islay_scotch', 'Kaffir lime bitters', 'blue_curacao_jar', 'four_roses_bourbon', 'Brovo Pink', 'Empress Gin', 'Tanqueray London Dry', 'Midori', 'Orange Bitters', 'Chartreuse', 'Prosecco', 'Amaretto', 'drillaud_elderflower', 'yu_gin', 'Irish Cream', 'gen-p', 'bacardi_gold', 'Famous Grouse', 'Blanc Vermouth', 'Falernum', 'Cointreau', 'Olive', 'Cranberry Juice', 'Tonic', 'angostura_orange_bitters', 'Green Chartreuse', 'Tequila Blanco', '509_canadian_whisky', 'Gentian Amaro', 'sandstone_white_whiskey', 'Smoky Scotch', 'luxardo_maraschino', 'Lemon twist', 'empress_gin', 'Del Maguey Classico', 'creme_de_cassie_de_dijon', 'Plantation Light', 'Del Maguey Vida', 'Lime juice', 'Lemon juice', 'Islay Scotch', 'Velvet Falernum', 'Fig Brandy', 'del_maguey_puebla', 'cognac_comandon', 'Ruby Porto', 'Rhum Barbancourt', 'BroVo Jammy', 'Brut', 'plantation_light', 'dry_curacao', 'Dark Creme de Cacao', 'Lime', 'Nocino', 'Heavy Cream', 'Triple Sec', 'Amaro Meletti', 'Cuervo Gold', 'red_blend_portugal', 'cuervo_gold', 'Pineapple Juice', 'Brandy', 'Ginger Beer', 'Rootbeer bitters', 'Creme de Cassis', 'tanqueray_london_dry', 'Absinthe', 'fidelitas_kirsch', 'Tequila', 'Rye', 'San Pellegrino Blood Orange', 'st_germain', 'Meyer lemon juice', 'Plantation Pineapple', 'Cardamaro', 'Mint', 'Lofi Gentian', 'Sloe Gin', '360 Huckleberry', 'Creme de Cacao', 'genepy', 'Orange Juice', 'lofi_gentian', 'Lapsang Whiskey', 'port', 'del_maguey_chichicapa', 'tacoma_punk', 'azunia_reposado', 'mellow_corn_whiskey_', 'kahana_mac_nut', 'Zirbenz', 'Creme de Violette', 'christian_brothers_vsop', 'saint_george_single_malt', 'kahlua', 'Rye Whiskey', 'mr_stacks_creme_de_cacao', 'Simple syrup', 'centenario_reposado', 'brovo_lucky_falernum', 'Reddit Aroma', 'Honey Ginger Syrup', 'mesquite_smoked_whiskey', 'Scotch Whisky', 'Vanilla Extract', 'Yuzu Curacao', 'Angostura orange bitters', 'fee_bros_black_walnut', '1800_tequila', 'Famous Grouse Smoky Black', 'brucato_chaparral', 'Lemon Twist', 'Tacoma Punk', 'boulard_calvados', 'Calvados', 'scrappy_black_lemon_bitters', 'Sonoma Cherrywood Rye', 'Gin', 'Yuzu Gin', 'berneroy_calvados_', 'roku', 'tj_mezcal', 'drip_coffee_liqueur', 'Honey Syrup', 'White Creme de Cacao', 'Smoky Scotch Whisky', 'Simple', 'Orgeat', 'Dark Rum', 'Sweet Vermouth', 'fee_bros_aztec_chocolate_bitters', 'Tanqueray Rangpur Lime', 'creme_de_noyaux', 'Scotch', 'Byrrh', 'Plantation Dark', 'yellowstone_bourbon', 'zignum_reposado', 'Yellow Chartreuse', 'Kirschwasser', 'Grapefruit Soda', 'Brovo Ginger Liqueur', 'rhum_barbancourt', 'wray_and_nephew_overproof', 'Angostura Orange Bitters', 'giffard_cacao', 'black_velvet', 'cristiani_amaretto', 'Red Wine', 'uncharted_rhapsody', 'Black Walnut Bitters', 'Nonino', 'Pineapple', 'del_maguey_classico', 'Bourbon', 'Campari', 'Planteray Coconut', 'Peychauds Bitters', 'Cointreau Noir', 'citadellr_gin', 'cointreau_noir', 'Egg White', 'dryfly_gin', 'Rosemary', 'White Rum', 'angostura_cacao_bitters', 'Angostura Bitters', 'kilbrin_irish', 'Macadamia Liqueur', 'bols_triple_sec', 'Brucato Woodlands', 'Nixta', 'arancino_cinque_terra', 'famous_grouse', 'craft_cordials_elderflower', 'Sparkling water', 'Champagne', 'Coconut Cream', 'Mezcal', 'high_west_bourye', 'bulleit_95_rye', 'chateaux_blue_curacao', 'Szechuan tincture', 'Meletti', 'hella_aztec_chocolate_bitters', 'largo_bay_151', 'Planteray Dark Rum', 'sipsmith_sloe_gin', 'Genepy', 'bainbridge_doug_fir_gin', 'Grapefruit Juice', 'Vodka', 'cointreau', 'Cognac', 'scrappy_grapefruit_bitters', 'Cinnamon Infused Whiskey', 'green_chartreuse', 'Canadian Whisky', 'pear_williams', 'Sugar', 'Lemon Juice', 'Coffee Liqueur', 'Orange Liqueur'}
+DEBUG: 02:06:28 - services.test_class:  Cocktail input
+DEBUG: 02:06:28 - services.test_class:  Recipe match results: True, Take Me With You, 1.0
+DEBUG: 02:06:28 - services.test_class:  Ingredient match results: False, Take Me With You, 0.576388888888889
+DEBUG: 02:06:28 - services.test_class:  Tag match results: False, Take Me With You, 0.5986842105263158
+DEBUG: 02:06:28 - services.recipe_parsing_helpers:  Sorted recipe: [('1', 'oz', 'Plantation Dark'), ('0.5', 'oz', 'Plantation Pineapple'), ('.5', 'oz', 'Lime Juice'), ('.5', 'oz', 'Meletti'), ('1', 'dash', 'Angostura Bitters')]
+INFO: 02:06:28 - services.test_class:  Recipe: Take Me With You 
+Ingredients: ['Plantation Dark', 'Plantation Pineapple', 'Lime Juice', 'Meletti', 'Angostura Bitters']
+DEBUG: 02:07:00 - services.test_class:  Cocktail input
+DEBUG: 02:07:00 - services.test_class:  Recipe match results: True, Let's Go Crazy, 0.7261904761904763
+DEBUG: 02:07:00 - services.test_class:  Ingredient match results: False, let's go, 0.6333333333333333
+DEBUG: 02:07:00 - services.test_class:  Tag match results: False, let's go, 0.611111111111111
+DEBUG: 02:07:01 - services.recipe_parsing_helpers:  Sorted recipe: [('1', 'oz', 'Gin'), ('1', 'oz', 'Blanc Vermouth'), ('0.5', 'oz', 'Campari'), ('0.5', 'oz', 'Planteray Coconut')]
+INFO: 02:07:01 - services.test_class:  Recipe: Let's Go Crazy 
+Ingredients: ['Gin', 'Blanc Vermouth', 'Campari', 'Planteray Coconut']
+INFO: 02:07:01 - services.test_class:  Tag found: Gin
+INFO: 02:07:01 - services.test_class:  Tag fully expanded: {'bainbridge_doug_fir_gin', 'dryfly_gin', 'roku', 'tanqueray_london_dry', 'empress_gin', 'citadellr_gin'}
+DEBUG: 02:07:17 - services.test_class:  Cocktail input
+DEBUG: 02:07:17 - services.test_class:  Recipe match results: True, Let's Go Crazy, 1.0
+DEBUG: 02:07:17 - services.test_class:  Ingredient match results: False, Let's Go Crazy, 0.6150793650793651
+DEBUG: 02:07:17 - services.test_class:  Tag match results: False, Let's Go Crazy, 0.6038961038961039
+DEBUG: 02:07:17 - services.recipe_parsing_helpers:  Sorted recipe: [('1', 'oz', 'Gin'), ('1', 'oz', 'Blanc Vermouth'), ('0.5', 'oz', 'Campari'), ('0.5', 'oz', 'Planteray Coconut')]
+INFO: 02:07:17 - services.test_class:  Recipe: Let's Go Crazy 
+Ingredients: ['Gin', 'Blanc Vermouth', 'Campari', 'Planteray Coconut']
+INFO: 02:07:17 - services.test_class:  Tag found: Gin
+INFO: 02:07:17 - services.test_class:  Tag fully expanded: {'bainbridge_doug_fir_gin', 'dryfly_gin', 'roku', 'tanqueray_london_dry', 'empress_gin', 'citadellr_gin'}
+DEBUG: 02:07:23 - services.test_class:  Cocktail input
+DEBUG: 02:07:23 - services.test_class:  Recipe match results: True, Let's Go Crazy, 1.0
+DEBUG: 02:07:23 - services.test_class:  Ingredient match results: False, Let's Go Crazy, 0.6150793650793651
+DEBUG: 02:07:23 - services.test_class:  Tag match results: False, Let's Go Crazy, 0.6038961038961039
+DEBUG: 02:07:23 - services.recipe_parsing_helpers:  Sorted recipe: [('1', 'oz', 'Gin'), ('1', 'oz', 'Blanc Vermouth'), ('0.5', 'oz', 'Campari'), ('0.5', 'oz', 'Planteray Coconut')]
+INFO: 02:07:23 - services.test_class:  Recipe: Let's Go Crazy 
+Ingredients: ['Gin', 'Blanc Vermouth', 'Campari', 'Planteray Coconut']
+INFO: 02:07:23 - services.test_class:  Tag found: Gin
+INFO: 02:07:23 - services.test_class:  Tag fully expanded: {'bainbridge_doug_fir_gin', 'dryfly_gin', 'roku', 'tanqueray_london_dry', 'empress_gin', 'citadellr_gin'}
+DEBUG: 02:07:31 - services.test_class:  Cocktail input
+DEBUG: 02:07:31 - services.test_class:  Recipe match results: True, Let's Go Crazy, 1.0
+DEBUG: 02:07:31 - services.test_class:  Ingredient match results: False, Let's Go Crazy, 0.6150793650793651
+DEBUG: 02:07:31 - services.test_class:  Tag match results: False, Let's Go Crazy, 0.6038961038961039
+DEBUG: 02:07:31 - services.recipe_parsing_helpers:  Sorted recipe: [('1', 'oz', 'Gin'), ('1', 'oz', 'Blanc Vermouth'), ('0.5', 'oz', 'Campari'), ('0.5', 'oz', 'Planteray Coconut')]
+INFO: 02:07:31 - services.test_class:  Recipe: Let's Go Crazy 
+Ingredients: ['Gin', 'Blanc Vermouth', 'Campari', 'Planteray Coconut']
+INFO: 02:07:31 - services.test_class:  Tag found: Gin
+INFO: 02:07:31 - services.test_class:  Tag fully expanded: {'bainbridge_doug_fir_gin', 'dryfly_gin', 'roku', 'tanqueray_london_dry', 'empress_gin', 'citadellr_gin'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Gin. 
+ Children: {'bainbridge_doug_fir_gin', 'tanqueray_london_dry', 'empress_gin', 'citadellr_gin', 'dryfly_gin', 'roku'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Creme de Violette. 
+ Children: {'pages_creme_de_violette'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Yellow Chartreuse (Inclusive). 
+ Children: {'gen-p', 'yellow_chartreuse'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Red Wine. 
+ Children: {'port', 'red_blend_portugal'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Chartreuse. 
+ Children: {'brucato_chaparral', 'genepy', 'gen-p', 'uncharted_rhapsody', 'green_chartreuse', 'yellow_chartreuse'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Elderflower Liqueur. 
+ Children: {'drillaud_elderflower', 'st_germain', 'craft_cordials_elderflower'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Tequila. 
+ Children: {'centenario_reposado', 'azunia_reposado', '1800_tequila', 'zignum_reposado', 'cuervo_gold'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Orange Bitters. 
+ Children: {'angostura_orange_bitters', 'hella_orange_bitters'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Mezcal. 
+ Children: {'del_maguey_classico', 'del_maguey_chichicapa', 'tj_mezcal', 'del_maguey_puebla'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Falernum. 
+ Children: {'velvet_falernum', 'brovo_lucky_falernum'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Brandy. 
+ Children: {'christian_brothers_vsop', 'christian_brothers_vs'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Sloe Gin. 
+ Children: {'sipsmith_sloe_gin'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Creme de Cacao. 
+ Children: {'mr_stacks_creme_de_cacao', 'giffard_cacao'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Orange Liqueur. 
+ Children: {'blue_curacao_jar', 'arancino_cinque_terra', 'dry_curacao', 'tacoma_punk', 'cointreau', 'cointreau_noir', 'mandarinetto', 'chateaux_blue_curacao', 'bols_triple_sec'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Maraschino. 
+ Children: {'luxardo_maraschino', 'cristiani_maraschino'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Whiskey. 
+ Children: {'509_canadian_whisky', 'sandstone_white_whiskey', 'sonoma_cherrywood_rye', 'four_roses_bourbon', 'famous_grouse', 'mesquite_smoked_whiskey', 'the_deacon', 'black_velvet', 'high_west_bourye', 'yellowstone_bourbon', 'famous_grouse_smoky_black', 'mellow_corn_whiskey_', 'bulleit_95_rye', 'knappogue_12_year', 'kilbrin_irish', 'saint_george_single_malt', 'aultmore_12_year'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Rum. 
+ Children: {'rhum_barbancourt', 'wray_and_nephew_overproof', 'plantation_light', 'plantation_dark', 'bacardi_gold', 'planteray_peru', 'largo_bay_151'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Calvados. 
+ Children: {'berneroy_calvados_', 'boulard_calvados'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Cognac. 
+ Children: {'cognac_comandon', 'christian_brothers_vsop', 'christian_brothers_vs'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Absinthe. 
+ Children: {'absente', 'marilyn_mansinthe'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Vodka (Inclusive). 
+ Children: {'red_huck_jar'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Light Rum. 
+ Children: {'plantation_light'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Dark Rum. 
+ Children: {'plantation_dark', 'rhum_barbancourt', 'planteray_peru'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Rye Whiskey. 
+ Children: {'sonoma_cherrywood_rye', 'bulleit_95_rye', 'high_west_bourye'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Tequila Blanco. 
+ Children: {'1800_tequila'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Bourbon. 
+ Children: {'yellowstone_bourbon', 'four_roses_bourbon', 'high_west_bourye'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: White Rum. 
+ Children: {'plantation_light'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Whisky. 
+ Children: {'509_canadian_whisky', 'sandstone_white_whiskey', 'sonoma_cherrywood_rye', 'four_roses_bourbon', 'famous_grouse', 'mesquite_smoked_whiskey', 'the_deacon', 'black_velvet', 'high_west_bourye', 'yellowstone_bourbon', 'famous_grouse_smoky_black', 'mellow_corn_whiskey_', 'bulleit_95_rye', 'knappogue_12_year', 'kilbrin_irish', 'saint_george_single_malt', 'aultmore_12_year'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Scotch. 
+ Children: {'famous_grouse_smoky_black', 'the_deacon', 'famous_grouse', 'aultmore_12_year'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Yuzu Gin. 
+ Children: {'yu_gin'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Black Lemon Bitters. 
+ Children: {'scrappy_black_lemon_bitters'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Kirschwasser. 
+ Children: {'fidelitas_kirsch'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Smoky Scotch Whisky. 
+ Children: {'famous_grouse_smoky_black', 'islay_scotch'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Aztec Chocolate Bitters. 
+ Children: {'hella_aztec_chocolate_bitters', 'fee_bros_aztec_chocolate_bitters'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Triple Sec. 
+ Children: {'blue_curacao_jar', 'arancino_cinque_terra', 'dry_curacao', 'tacoma_punk', 'cointreau', 'cointreau_noir', 'mandarinetto', 'chateaux_blue_curacao', 'bols_triple_sec'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Scotch Whisky. 
+ Children: {'famous_grouse_smoky_black', 'the_deacon', 'famous_grouse', 'aultmore_12_year'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Grapefruit Bitters. 
+ Children: {'scrappy_grapefruit_bitters'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Pear Brandy. 
+ Children: {'pear_williams'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Amaretto. 
+ Children: {'cristiani_amaretto', 'creme_de_noyaux'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Coffee Liqueur. 
+ Children: {'kahlua', 'drip_coffee_liqueur'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Overproof Rum. 
+ Children: {'largo_bay_151', 'wray_and_nephew_overproof'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Black Walnut Bitters. 
+ Children: {'fee_bros_black_walnut'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Dark Creme de Cacao. 
+ Children: {'giffard_cacao'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Planteray Dark Rum. 
+ Children: {'plantation_dark'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Smoky Scotch. 
+ Children: {'famous_grouse_smoky_black', 'islay_scotch', 'mesquite_smoked_whiskey'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: White Creme de Cacao. 
+ Children: {'mr_stacks_creme_de_cacao'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Macadamia Liqueur. 
+ Children: {'kahana_mac_nut'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Creme de Cassis. 
+ Children: {'creme_de_cassie_de_dijon'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Canadian Whisky. 
+ Children: {'509_canadian_whisky', 'black_velvet'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Del Maguey Vida. 
+ Children: {'del_maguey_classico', 'del_maguey_chichicapa', 'del_maguey_puebla'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Gentian Amaro. 
+ Children: {'lofi_gentian'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  Tag identified: Chocolate Bitters. 
+ Children: {'hella_aztec_chocolate_bitters', 'fee_bros_aztec_chocolate_bitters', 'angostura_cacao_bitters'}
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  All ingredients identified:
+DEBUG: 02:10:29 - services.recipe_parsing_helpers:  {'pages_creme_de_violette', 'Maple Syrup', 'sonoma_cherrywood_rye', 'Chocolate Bitters', 'Whiskey', 'Orange Flower Water', 'planteray_peru', 'Peachtree', 'Prickly Pear Syrup', 'knappogue_12_year', 'Szechuan bitters', 'Hpnotiq', 'Brucato Chaparral', 'BroVo Amaro #4', 'Rum', 'Cookie Monster Bitters', 'velvet_falernum', 'Amaro 14', 'Simple Syrup', 'Maraschino', 'Club Soda', 'the_deacon', 'Grapefruit Bitters', 'Seltzer', 'christian_brothers_vs', 'Lillet Blanc', 'mandarinetto', 'Lime Juice', 'Whisky', 'Overproof Rum', 'marilyn_mansinthe', 'Aztec Chocolate Bitters', 'Aperol', 'Grapefruit Sparkling Water', 'Douglas Fir', 'aultmore_12_year', 'Pear Brandy', 'Yellow Chartreuse (Inclusive)', 'Elderflower Liqueur', 'Hella Orange Bitters', 'plantation_dark', 'Cinnamon', 'White Sugar', 'Lemon', 'hella_orange_bitters', 'absente', 'Black Lemon Bitters', 'Szechuan Tincture', 'famous_grouse_smoky_black', 'Four Roses Bourbon', 'cristiani_maraschino', 'yellow_chartreuse', 'Vodka (Inclusive)', 'Light Rum', 'Dry Vermouth', 'red_huck_jar', 'islay_scotch', 'Kaffir lime bitters', 'blue_curacao_jar', 'four_roses_bourbon', 'Brovo Pink', 'Empress Gin', 'Tanqueray London Dry', 'Midori', 'Orange Bitters', 'Chartreuse', 'Prosecco', 'Amaretto', 'drillaud_elderflower', 'yu_gin', 'Irish Cream', 'gen-p', 'bacardi_gold', 'Famous Grouse', 'Blanc Vermouth', 'Falernum', 'Cointreau', 'Olive', 'Cranberry Juice', 'Tonic', 'angostura_orange_bitters', 'Green Chartreuse', 'Tequila Blanco', '509_canadian_whisky', 'Gentian Amaro', 'sandstone_white_whiskey', 'Smoky Scotch', 'luxardo_maraschino', 'Lemon twist', 'empress_gin', 'Del Maguey Classico', 'creme_de_cassie_de_dijon', 'Plantation Light', 'Del Maguey Vida', 'Lime juice', 'Lemon juice', 'Islay Scotch', 'Velvet Falernum', 'Fig Brandy', 'del_maguey_puebla', 'cognac_comandon', 'Ruby Porto', 'Rhum Barbancourt', 'BroVo Jammy', 'Brut', 'plantation_light', 'dry_curacao', 'Dark Creme de Cacao', 'Lime', 'Nocino', 'Heavy Cream', 'Triple Sec', 'Amaro Meletti', 'Cuervo Gold', 'red_blend_portugal', 'cuervo_gold', 'Pineapple Juice', 'Brandy', 'Ginger Beer', 'Rootbeer bitters', 'Creme de Cassis', 'tanqueray_london_dry', 'Absinthe', 'fidelitas_kirsch', 'Tequila', 'Rye', 'San Pellegrino Blood Orange', 'st_germain', 'Meyer lemon juice', 'Plantation Pineapple', 'Cardamaro', 'Mint', 'Lofi Gentian', 'Sloe Gin', '360 Huckleberry', 'Creme de Cacao', 'genepy', 'Orange Juice', 'lofi_gentian', 'Lapsang Whiskey', 'port', 'del_maguey_chichicapa', 'tacoma_punk', 'azunia_reposado', 'mellow_corn_whiskey_', 'kahana_mac_nut', 'Zirbenz', 'Creme de Violette', 'christian_brothers_vsop', 'saint_george_single_malt', 'kahlua', 'Rye Whiskey', 'mr_stacks_creme_de_cacao', 'Simple syrup', 'centenario_reposado', 'brovo_lucky_falernum', 'Reddit Aroma', 'Honey Ginger Syrup', 'mesquite_smoked_whiskey', 'Scotch Whisky', 'Vanilla Extract', 'Yuzu Curacao', 'Angostura orange bitters', 'fee_bros_black_walnut', '1800_tequila', 'Famous Grouse Smoky Black', 'brucato_chaparral', 'Lemon Twist', 'Tacoma Punk', 'boulard_calvados', 'Calvados', 'scrappy_black_lemon_bitters', 'Sonoma Cherrywood Rye', 'Gin', 'Yuzu Gin', 'berneroy_calvados_', 'roku', 'tj_mezcal', 'drip_coffee_liqueur', 'Honey Syrup', 'White Creme de Cacao', 'Smoky Scotch Whisky', 'Simple', 'Orgeat', 'Dark Rum', 'Sweet Vermouth', 'fee_bros_aztec_chocolate_bitters', 'Tanqueray Rangpur Lime', 'creme_de_noyaux', 'Scotch', 'Byrrh', 'Plantation Dark', 'yellowstone_bourbon', 'zignum_reposado', 'Yellow Chartreuse', 'Kirschwasser', 'Grapefruit Soda', 'Brovo Ginger Liqueur', 'rhum_barbancourt', 'wray_and_nephew_overproof', 'Angostura Orange Bitters', 'giffard_cacao', 'black_velvet', 'cristiani_amaretto', 'Red Wine', 'uncharted_rhapsody', 'Black Walnut Bitters', 'Nonino', 'Pineapple', 'del_maguey_classico', 'Bourbon', 'Campari', 'Planteray Coconut', 'Peychauds Bitters', 'Cointreau Noir', 'citadellr_gin', 'cointreau_noir', 'Egg White', 'dryfly_gin', 'Rosemary', 'White Rum', 'angostura_cacao_bitters', 'Angostura Bitters', 'kilbrin_irish', 'Macadamia Liqueur', 'bols_triple_sec', 'Brucato Woodlands', 'Nixta', 'arancino_cinque_terra', 'famous_grouse', 'craft_cordials_elderflower', 'Sparkling water', 'Champagne', 'Coconut Cream', 'Mezcal', 'high_west_bourye', 'bulleit_95_rye', 'chateaux_blue_curacao', 'Szechuan tincture', 'Meletti', 'hella_aztec_chocolate_bitters', 'largo_bay_151', 'Planteray Dark Rum', 'sipsmith_sloe_gin', 'Genepy', 'bainbridge_doug_fir_gin', 'Grapefruit Juice', 'Vodka', 'cointreau', 'Cognac', 'scrappy_grapefruit_bitters', 'Cinnamon Infused Whiskey', 'green_chartreuse', 'Canadian Whisky', 'pear_williams', 'Sugar', 'Lemon Juice', 'Coffee Liqueur', 'Orange Liqueur'}
+DEBUG: 02:14:43 - services.test_class:  Cocktail input
+DEBUG: 02:14:43 - services.test_class:  Recipe match results: True, Take Me With You, 1.0
+DEBUG: 02:14:43 - services.test_class:  Ingredient match results: False, Take Me With You, 0.576388888888889
+DEBUG: 02:14:43 - services.test_class:  Tag match results: False, Take Me With You, 0.5986842105263158
+DEBUG: 02:14:43 - services.recipe_parsing_helpers:  Sorted recipe: [('1', 'oz', 'Plantation Dark'), ('0.5', 'oz', 'Plantation Pineapple'), ('.5', 'oz', 'Lime Juice'), ('.5', 'oz', 'Meletti'), ('1', 'dash', 'Angostura Bitters')]
+INFO: 02:14:43 - services.test_class:  Recipe: Take Me With You 
+Ingredients: ['Plantation Dark', 'Plantation Pineapple', 'Lime Juice', 'Meletti', 'Angostura Bitters']
+DEBUG: 02:15:10 - services.test_class:  Cocktail input
+DEBUG: 02:15:10 - services.test_class:  Recipe match results: True, The Beautiful Ones, 1.0
+DEBUG: 02:15:10 - services.test_class:  Ingredient match results: False, The Beautiful Ones, 0.6388888888888888
+DEBUG: 02:15:10 - services.test_class:  Tag match results: False, The Beautiful Ones, 0.6368945868945869
+DEBUG: 02:15:10 - services.recipe_parsing_helpers:  Sorted recipe: [('1.5', 'oz', 'Plantation Dark'), ('0.5', 'oz', 'Red Wine'), ('.5', 'oz', 'Lemon'), ('.25', 'oz', 'Simple Syrup')]
+INFO: 02:15:10 - services.test_class:  Recipe: The Beautiful Ones 
+Ingredients: ['Plantation Dark', 'Red Wine', 'Lemon', 'Simple Syrup']
+INFO: 02:15:10 - services.test_class:  Tag found: Red Wine
+INFO: 02:15:10 - services.test_class:  Tag fully expanded: {'port', 'red_blend_portugal'}
+DEBUG: 02:15:20 - services.test_class:  Cocktail input
+DEBUG: 02:15:20 - services.test_class:  Recipe match results: True, Computer Blue, 1.0
+DEBUG: 02:15:21 - services.test_class:  Ingredient match results: False, Computer Blue, 0.6130536130536131
+DEBUG: 02:15:21 - services.test_class:  Tag match results: False, Computer Blue, 0.668997668997669
+DEBUG: 02:15:21 - services.recipe_parsing_helpers:  Sorted recipe: [('1', 'oz', 'Hpnotiq'), ('1', 'oz', 'Tanqueray Rangpur Lime'), ('.5', 'oz', 'Douglas Fir'), ('1', 'Squeeze', 'Lemon'), ('1', 'Splash', 'Empress Gin')]
+INFO: 02:15:21 - services.test_class:  Recipe: Computer Blue 
+Ingredients: ['Hpnotiq', 'Tanqueray Rangpur Lime', 'Douglas Fir', 'Lemon', 'Empress Gin']
